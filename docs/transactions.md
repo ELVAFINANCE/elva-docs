@@ -1,0 +1,41 @@
+# Reading transactions
+
+What readTransfer accepts, what it refuses and how to handle other transactions.
+
+`readTransfer` takes the serialized message of a transaction and returns the one SOL transfer inside it.
+
+```
+const t = readTransfer(messageBytes);
+// t.sender, t.recipient, t.amount, t.priorityFee, t.transaction
+```
+
+## What it accepts
+
+- Legacy and version 0 messages with one signer
+- One System Program transfer
+- Compute unit limit and compute unit price instructions
+
+## What it refuses
+
+| Found | Why |
+| --- | --- |
+| Version 1 transactions, live since September 2026 | Elva doesn't read this format yet |
+| A second transfer | Drainers hide one behind the payment you expect |
+| Any other program | Elva can't say what it does |
+| Address lookup tables | They hide accounts outside the message |
+| A priority fee above 100,000 lamports | A fee can empty a wallet too |
+| Extra or missing bytes | The message isn't what it seems |
+
+## Allow a higher fee
+
+```
+readTransfer(messageBytes, { maxPriorityFee: 500_000n });
+```
+
+Without a compute unit limit, Elva assumes the highest one Solana allows. The real fee may be lower.
+
+## Tokens and other programs
+
+Not supported yet. You can decode such a transaction yourself and pass `hashTransaction(messageBytes)` as the intent's `transaction`. The receipt is then bound to those bytes, but the meaning is your responsibility.
+
+Try it without code in [Transaction check](https://elva-finance.vercel.app/inspect.html).
