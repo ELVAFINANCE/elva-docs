@@ -55,4 +55,4 @@ if (settled) await db.deliverOnce(order.id, signature);
 
 Make `signature` unique in your database. Otherwise one payment could be claimed for two orders. You rely on your RPC provider for finality, so use one you trust.
 
-[Check a payment by hand](https://elva-finance.vercel.app/payment.html)
+[Check a payment by hand](https://www.elva.finance/payment.html)

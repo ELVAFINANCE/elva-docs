@@ -24,7 +24,7 @@ Above a limit, the status is 429 and the header `retry-after` says how many seco
 The state of each part, and the public review and sealing keys. The server may reuse an answer for three seconds.
 
 ```
-curl https://elva-finance.vercel.app/api/status
+curl https://www.elva.finance/api/status
 ```
 
 ## POST /api/review

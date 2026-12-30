@@ -29,4 +29,4 @@ Remove a member by removing their public key. Approvals they already gave stop c
 
 ## Who enforces it
 
-Your software does, not Solana. If someone controls the server and the wallet key, they can skip the count. For large amounts, use a Solana multisig program as well. [Practise with a team](https://elva-finance.vercel.app/team.html).
+Your software does, not Solana. If someone controls the server and the wallet key, they can skip the count. For large amounts, use a Solana multisig program as well. [Practise with a team](https://www.elva.finance/team.html).

@@ -39,4 +39,4 @@ if (hashTransaction(final) !== hashTransaction(message)) {
 
 ## See it working
 
-[Elva Pay](https://elva-finance.vercel.app/wallet.html) does all of this on devnet, and has a practice wallet if you haven't installed one.
+[Elva Pay](https://www.elva.finance/wallet.html) does all of this on devnet, and has a practice wallet if you haven't installed one.

@@ -38,4 +38,4 @@ Without a compute unit limit, Elva assumes the highest one Solana allows. The re
 
 Not supported yet. You can decode such a transaction yourself and pass `hashTransaction(messageBytes)` as the intent's `transaction`. The receipt is then bound to those bytes, but the meaning is your responsibility.
 
-Try it without code in [Transaction check](https://elva-finance.vercel.app/inspect.html).
+Try it without code in [Transaction check](https://www.elva.finance/inspect.html).

@@ -46,4 +46,4 @@ Save the receipt and its policy with the order. To check an old one, pass its ow
 verifyReceipt(receipt, receipt.intent, PUBLIC_KEY, receipt.issuedAt);
 ```
 
-A receipt contains wallet addresses and amounts, so treat it like any other payment record. [Verify a receipt](https://elva-finance.vercel.app/verify.html) does this in the browser.
+A receipt contains wallet addresses and amounts, so treat it like any other payment record. [Verify a receipt](https://www.elva.finance/verify.html) does this in the browser.

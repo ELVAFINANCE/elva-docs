@@ -12,8 +12,8 @@ What Elva can't do yet, and what to know before using it.
 - The server runs on ordinary hosting, without sealed hardware.
 - Checks on Elva's website run in code from that website. For an independent check, install the SDK and use a public key you have pinned.
 - Team approvals and agent policies are enforced by your own software, not by Solana.
-- The [Service directory](https://elva-finance.vercel.app/services.html) is filled in by hand. Elva doesn't test or endorse a listed service.
+- The [Service directory](https://www.elva.finance/services.html) is filled in by hand. Elva doesn't test or endorse a listed service.
 - The Assistant and Compare models are switched off unless the owner of the server adds an AI provider.
 - There is no list of revoked keys. See [Keys](keys.md) for how to replace one.
 - The public API limits requests per connection. Unless the owner connects a shared store, each copy of the server counts for itself, so the real limit is looser. See [HTTP API](api.md).
-- [Elva Pay](https://elva-finance.vercel.app/wallet.html) and merchant orders work on devnet only.
+- [Elva Pay](https://www.elva.finance/wallet.html) and merchant orders work on devnet only.

@@ -39,4 +39,4 @@ Each receipt holds `hashPolicy(policy)`. Save the policy next to the receipt, an
 
 ## What a policy can't do
 
-It judges one payment at a time. Daily totals, business hours or a second opinion need your own code around it. [Agent studio](https://elva-finance.vercel.app/studio.html) lets you try rules before you use them.
+It judges one payment at a time. Daily totals, business hours or a second opinion need your own code around it. [Agent studio](https://www.elva.finance/studio.html) lets you try rules before you use them.

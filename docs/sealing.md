@@ -31,4 +31,4 @@ Someone can store encrypted data today and open it when they have a quantum comp
 - It doesn't hide the size or the time.
 - If the reader's secret key leaks, old envelopes can be opened. Make new keys from time to time.
 
-Try it in [Sealed messages](https://elva-finance.vercel.app/seal.html).
+Try it in [Sealed messages](https://www.elva.finance/seal.html).

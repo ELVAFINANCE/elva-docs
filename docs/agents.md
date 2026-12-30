@@ -41,4 +41,4 @@ if (today + BigInt(intent.amount) > DAILY_LIMIT)
 - Fund the agent's wallet with a small amount and top it up by hand.
 - Log every refusal. A sudden rise is often the first sign of trouble.
 
-Watch a policy at work in [Agent studio](https://elva-finance.vercel.app/studio.html).
+Watch a policy at work in [Agent studio](https://www.elva.finance/studio.html).

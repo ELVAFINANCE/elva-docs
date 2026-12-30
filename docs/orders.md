@@ -42,7 +42,7 @@ Use one `idempotency-key` per purchase. If the answer gets lost, send the same r
 
 ## 2. Send the customer to it
 
-Open `wallet.html?order=ORDER_ID` on the Elva server. [Elva Pay](https://elva-finance.vercel.app/wallet.html) loads the order and locks the amount and the wallet. Anyone with the link can see the order, so don't put private details in the description.
+Open `wallet.html?order=ORDER_ID` on the Elva server. [Elva Pay](https://www.elva.finance/wallet.html) loads the order and locks the amount and the wallet. Anyone with the link can see the order, so don't put private details in the description.
 
 ## 3. Wait for paid
 

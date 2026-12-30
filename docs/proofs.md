@@ -2,7 +2,7 @@
 
 What the Lean proofs say about merchant orders, what they leave out and how to repeat them.
 
-Six settlement rules are proved in a Lean reference model. Separately, Elva tests the code of its server against the cases of that model. The [Proof Explorer](https://elva-finance.vercel.app/proofs.html) shows each rule, its proof and the result.
+Six settlement rules are proved in a Lean reference model. Separately, Elva tests the code of its server against the cases of that model. The [Proof Explorer](https://www.elva.finance/proofs.html) shows each rule, its proof and the result.
 
 ## What Lean does
 
