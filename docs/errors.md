@@ -30,7 +30,7 @@ What Elva's error messages mean and what to do about them.
 | 422 | The payment was understood and refused |
 | 429 | Too many requests. The header `retry-after` says how long to wait |
 | 502, 504 | Solana, the AI provider or the hardware provider didn't answer |
-| 503 | A setting is missing, a feature is switched off, the order store didn't answer, or Solana's RPC provider is busy |
+| 503 | A setting is missing, a feature is switched off or paused, the order store didn't answer, or Solana's RPC provider is busy |
 
 ## A receipt that fails
 

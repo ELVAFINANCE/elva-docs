@@ -25,6 +25,8 @@ const t = readTransfer(messageBytes);
 | Address lookup tables | They hide accounts outside the message |
 | A priority fee above 100,000 lamports | A fee can empty a wallet too |
 | Extra or missing bytes | The message isn't what it seems |
+| Lengths in a longer form than needed | They would be a second way to write the same payment |
+| An account listed twice, or named but not listed | Solana refuses it too |
 
 ## Allow a higher fee
 
@@ -38,4 +40,4 @@ Without a compute unit limit, Elva assumes the highest one Solana allows. The re
 
 Not supported yet. You can decode such a transaction yourself and pass `hashTransaction(messageBytes)` as the intent's `transaction`. The receipt is then bound to those bytes, but the meaning is your responsibility.
 
-Try it without code in [Transaction check](https://www.elva.finance/inspect.html).
+[Transaction check](https://www.elva.finance/inspect.html) reads more than `readTransfer`. It explains the steps of token and other common programs in plain words, so that you can see what you would sign. It never leads to a receipt.

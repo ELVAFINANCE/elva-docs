@@ -1,8 +1,21 @@
 # Elva documentation
 
+<p><img src="img/start.webp" alt="What do you want to do? Take payments, connect a wallet, give an agent money, or check the claims." width="100%"></p>
+
 Guides for [Elva](https://github.com/ELVAFINANCE/elva-sdk): post-quantum payment receipts for Solana apps.
 
 > **Developer preview.** Elva hasn't been audited. The hosted server sends payments on Solana devnet only.
+
+| I want to | Start with | Then |
+| --- | --- | --- |
+| Take payments | [Checkout](docs/checkout.md) | [Merchant orders](docs/orders.md), [Settlement](docs/settlement.md) |
+| Connect a wallet | [Wallets](docs/wallet.md) | [React](docs/react.md), [Transactions](docs/transactions.md) |
+| Give an agent money | [Agents](docs/agents.md) | [Policies](docs/policies.md), [Team approvals](docs/teams.md) |
+| Check the claims | [Threat model](docs/threats.md) | [Cryptography](docs/crypto.md), [Limits](docs/limits.md), [Proofs](docs/proofs.md) |
+
+To see it work first, open [Elva Pay](https://www.elva.finance/wallet.html) with a wallet on devnet:
+
+<p><a href="https://www.elva.finance/wallet.html"><img src="img/pay.webp" alt="Elva Pay on Elva’s website. Send SOL with a receipt, on devnet only." width="100%"></a></p>
 
 ## Guides
 
@@ -38,7 +51,7 @@ Guides for [Elva](https://github.com/ELVAFINANCE/elva-sdk): post-quantum payment
 - [Threat model](docs/threats.md): Which attacks Elva's checks detect, which they only make harder and which they can't stop.
 - [Cryptography](docs/crypto.md): The algorithms, sizes and key derivation used by Elva.
 - [Limits](docs/limits.md): What Elva can't do yet, and what to know before using it.
-- [Formal proofs](docs/proofs.md): What the Lean proofs say about merchant orders, what they leave out and how to repeat them.
+- [Formal proofs](docs/proofs.md): What the Lean proofs say about merchant orders and about reading a transaction, what they leave out and how to repeat them.
 
 ## About these files
 

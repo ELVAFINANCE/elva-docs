@@ -34,4 +34,4 @@ export const ELVA_PUBLIC_KEY = {
 
 ## Replace a seed
 
-There is no revocation list in version 0.6.1. To replace a key, ship an app that accepts the new public key, switch the server to the new seed, then remove the old key from the app. Receipts live for minutes, so the overlap can be short. If a seed leaks, switch at once and accept that open checkouts will fail.
+There is no revocation list in version 0.7.1. To replace a key, ship an app that accepts the new public key, switch the server to the new seed, then remove the old key from the app. Receipts live for minutes, so the overlap can be short. If a seed leaks, switch at once and accept that open checkouts will fail.

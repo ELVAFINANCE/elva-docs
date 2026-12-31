@@ -15,13 +15,14 @@ Requests from pages on other websites are refused with status 403. Call the API 
 | Creating or cancelling an order | 60 a minute, and 10 wrong keys in ten minutes |
 | `send` | 10 a minute |
 | `confidential` with a model | 6 a minute |
-| `chat` | 10 a minute and 100 a day, plus a daily budget for the whole server |
+| `chat` | 10 a minute and 100 a day, plus spending limits for the whole server |
+| `services` | 5 listings a day |
 
 Above a limit, the status is 429 and the header `retry-after` says how many seconds to wait. This public server can change its limits at any time and promises no uptime.
 
 ## GET /api/status
 
-The state of each part, and the public review and sealing keys. The server may reuse an answer for three seconds.
+The state of each part, and the public review and sealing keys. The server may reuse an answer for three seconds. `paused` lists the parts the owner has stopped. With `?health` the answer is status 503 while a part that is switched on doesn't work.
 
 ```
 curl https://www.elva.finance/api/status
@@ -80,6 +81,10 @@ Needs `network` and `address`. Answers the eight latest finalized transactions.
 ## GET /api/confidential
 
 Without parameters, lists the provider's models. With `model`, checks that model's hardware now. This can take several seconds.
+
+## POST /api/services
+
+Send `{ listing }`, signed and confirmed by its wallet, as the [Service directory](https://www.elva.finance/services.html#new) page makes it. It waits for the site owner and isn't published. Off without a shared store.
 
 ## POST /api/chat
 
