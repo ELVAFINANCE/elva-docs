@@ -40,4 +40,4 @@ Without a compute unit limit, Elva assumes the highest one Solana allows. The re
 
 Not supported yet. You can decode such a transaction yourself and pass `hashTransaction(messageBytes)` as the intent's `transaction`. The receipt is then bound to those bytes, but the meaning is your responsibility.
 
-[Transaction check](https://www.elva.finance/inspect.html) reads more than `readTransfer`. It explains the steps of token and other common programs in plain words, so that you can see what you would sign. It never leads to a receipt.
+[Transaction check](https://www.elva.finance/inspect.html) reads more than `readTransfer`. It explains the steps of token and other common programs, and of swaps through Jupiter, in plain words, so that you can see what you would sign. It never leads to a receipt.

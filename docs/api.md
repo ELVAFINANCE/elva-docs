@@ -73,7 +73,7 @@ Add `"simulate": true` to try a reviewed transaction on devnet without a signatu
 
 ## GET /api/account
 
-Needs `network`, plus `address`, `mint` or both. Answers SOL and token balances and the supply. With `tables` instead, a list of up to 20 lookup tables with commas between them, it answers `{ tables }`: the addresses in each table that could be opened.
+Needs `network`, plus `address`, `mint` or both. Answers SOL and token balances and the supply. With `tables` instead, a list of up to 20 lookup tables with commas between them, it answers `{ tables }`: the addresses in each table that could be opened. With `accounts`, a list of up to 40 addresses, it answers `{ accounts }`: `mint` and `owner` of each token account, and `decimals` of each token. Anything else is left out.
 
 ## GET /api/activity
 
