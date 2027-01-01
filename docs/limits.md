@@ -2,7 +2,7 @@
 
 What Elva can't do yet, and what to know before using it.
 
-- Version 0.7.1 hasn't been audited. Don't rely on it alone for real money.
+- Version 0.8.0 hasn't been audited. Don't rely on it alone for real money.
 - Only SOL transfers in legacy and version 0 transactions can be read. Solana's version 1 format, live since September 2026, is refused, and so are tokens such as USDC.
 - Solana transactions are still signed with Ed25519. Elva protects the decision to pay.
 - The check runs inside your app. Code that controls your app can skip it.

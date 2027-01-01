@@ -24,6 +24,10 @@ A second model describes how the SDK reads a transaction. Eight theorems about i
 
 The model is stricter than the SDK was before 0.7.1. That version accepted some malformed messages, such as one with a length in a longer form than needed. As far as we know Solana refuses such a transaction, so nobody could be paid with it, but it shouldn't have got a receipt. The proof that no byte is left out isn't possible for such a reader. The SDK now follows the model.
 
+## Any transaction
+
+A third model describes how Transaction check splits any transaction. Six theorems about it are proved, and the page split all 4,460 test messages as the model does. They say that every byte is shown, and shown once, that no step is missing, that a step can't name an account that isn't listed, and that whatever fits the format is read. The model covers legacy messages, version 0 with lookup tables, and version 1. It says what the bytes are. What a step means in plain words is tested, not proved.
+
 ## Changed in 0.6.1
 
 The first model refused every payment once the expiry time was reached, even one that was made in time and only checked later. That wasn't the intended rule, and the code did something else. Now both follow the rule in [Merchant orders](orders.md#when-a-payment-is-in-time). The theorem about expiry says something different than before. It wasn't made easier to prove: more theorems limit what may count as in time.

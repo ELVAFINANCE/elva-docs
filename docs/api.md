@@ -57,6 +57,7 @@ Send `{ orderId, signature }` after paying. The server looks the payment up on S
 | --- | --- |
 | `network` | `solana:mainnet` or `solana:devnet` |
 | `signature` | A transaction signature |
+| `newest` | Optional. `1` also answers version 1 transactions, which the SDK doesn't read |
 
 Answers `{ transaction }` for `checkSettlement`, or 404 while it isn't finalized.
 
@@ -72,7 +73,7 @@ Add `"simulate": true` to try a reviewed transaction on devnet without a signatu
 
 ## GET /api/account
 
-Needs `network`, plus `address`, `mint` or both. Answers SOL and token balances and the supply.
+Needs `network`, plus `address`, `mint` or both. Answers SOL and token balances and the supply. With `tables` instead, a list of up to 20 lookup tables with commas between them, it answers `{ tables }`: the addresses in each table that could be opened.
 
 ## GET /api/activity
 
